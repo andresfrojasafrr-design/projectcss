@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andres Rojas Portafolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+        integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="./assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/utils.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/sections.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/nav.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/portfolio.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/skillset.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/experience.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/contact.css">
+    </head>
+
+<body>
+    <header>
+        <img class="circle" src="./assets/img/logos/large.png" alt="logo large">
+        <h1>Andres Rojas</h1>
+        <hr />
+        <h2>Desarrollador Frontend</h2>
+        <video autoplay loop muted>
+            <source src="./assets/video/hero.mp4" />
+        </video>
+    </header>
+    <nav id="navbar" class="open">
+        <div>
+            <a href="/">
+                <img src="./assets/img/logos/small.png" alt="small logo">
+                <span>Andres Rojas <small>Desarrollador Froented</small></span>
+            </a>
+            <button id="hamburguer">☰</button>
+        </div>
+        <ul>
+            <ul><a href="#portfolio">Portfolio</a></ul>
+            <ul><a href="#skillset">Skillset</a></ul>
+            <ul><a href="#experience">Experience</a></ul>
+            <ul><a href="#contact">Contact</a></ul>
+        </ul>
+    </nav>
+    <main>
+        <section id="portafolio">
+            <h3>Portafolio</h3>
+            <hr />
+            <div>
+                <button>
+                    <img src="./assets/img/portfolio/tesla.png" alt="">
+                    <h4>Proyecto 1</h4>
+                </button>
+                <br>
+                <button>
+                    <img src="./assets/img/portfolio/renai.jpeg" alt="">
+                    <h4>Proyecto 2</h4>
+                </button>
+                <br>
+                <button>
+                    <img src="./assets/img/portfolio/images2.jpeg" alt="">
+                </button>
+                
+            </div>
+        </section>
+        <section id="skillset" class="even">
+            <h3>Skillset</h3>
+            <hr />
+            <div>
+                <div>
+                    <img src="./assets/img/skillset/html.svg" alt="html logo">
+                    <span class="tooltip">HTML</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/icons8-css-logo.svg" alt="css logo">
+                    <span class="tooltip">CSS</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/1280px-Unofficial_JavaScript_logo_2.svg.png" alt="javascript logo">
+                    <span class="tooltip">Javascript</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/git-icon-logo-svgrepo-com.svg" alt="GIT logo">
+                    <span class="tooltip">GIT</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/hostinger.svg" alt="Hostinguer logo">
+                    <span class="tooltip">Hostinguer</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/npm-svgrepo-com.svg" alt="npm logo">
+                    <span class="tooltip">npm</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/bash02-svgrepo-com.svg" alt="bash logo">
+                    <span class="tooltip">bash</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/node-js-svgrepo-com.svg" alt="node logo">
+                    <span class="tooltip">Node.js</span>
+                </div>
+                <div>
+                    <img src="./assets/img/skillset/react-javascript-js-framework-facebook-svgrepo-com.svg"
+                        alt="html logo">
+                    <span class="tooltip">React</span>
+                </div>
+            </div>
+        </section>
+        <section id="experience">
+            <h3>Experience</h3>
+            <hr />
+            <div>
+                <a href=""></a>
+                <h4>Trabajo 1</h4>
+                <a href=""></a>
+                <h4>Trabajo 2</h4>
+                <a href=""></a>
+                <h4>Trabajo 3</h4>
+            </div>
+        </section>
+        <section id="contact" class="even">
+            <h3>Contact</h3>
+            <hr />
+
+            <!-- Utiliza Formspree -->
+            <form action="https://formspree.io/f/xkoevrzj" method="POST">
+                <label>
+                    Your email:
+                    <input type="email" name="email">
+                </label>
+                <label>
+                    Your message:
+                    <textarea name="message" maxlength="800"></textarea>
+                </label>
+                <!-- your other form fields go here -->
+                <button type="submit">Send</button>
+            </form>
+            <nav id="social-media">
+                <a href="linkedin.com/in/andres-felipe-rojas-rojas-35459785"></a>
+                <img src="./assets/img/social/linkedin.png" id="linkedin" alt="linkedin logo">
+                <a href="https://github.com/andresfrojasafrr-design"></a>
+                <img src="./assets/img/social/github.png" alt="github logo">
+                <a href="https://www.youtube.com/@AndresFelipeRojasRojas-k9f"></a>
+                <img src="./assets/img/social/youtube.png" alt="youtube logo">
+            </nav>
+        </section>
+    </main>
+    <footer>
+        <small>Developed and designed by Andres Rojas. ©2026. All rights reserved.</small>
+    </footer>
+</body>
+
+</html>
